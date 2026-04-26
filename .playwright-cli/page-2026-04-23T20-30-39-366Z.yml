@@ -1,0 +1,396 @@
+- generic [ref=e3]:
+  - banner:
+    - generic [ref=e4]:
+      - link "بصمة مبادرة نساء مدن المستقبل" [ref=e402] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: بصمة
+          - generic [ref=e9]: مبادرة نساء مدن المستقبل
+      - navigation "Primary" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "الرئيسية" [ref=e403] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e14]:
+            - link "عن بصمة" [ref=e404] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e16]:
+            - button "جميع البصمات" [ref=e405] [cursor=pointer]:
+              - generic [ref=e18]: جميع البصمات
+            - menu:
+              - link "جميع البصمات":
+                - /url: /all-basmahs
+              - link "بصمة 1":
+                - /url: /basmah-1
+              - link "بصمة 2":
+                - /url: /basmah-2
+          - listitem [ref=e21]:
+            - link "الفعاليات" [ref=e406] [cursor=pointer]:
+              - /url: /events
+          - listitem [ref=e23]:
+            - link "التذاكر" [ref=e407] [cursor=pointer]:
+              - /url: /tickets
+          - listitem [ref=e25]:
+            - link "كن شريكًا" [ref=e408] [cursor=pointer]:
+              - /url: /partners
+          - listitem [ref=e27]:
+            - link "الإعلام" [ref=e409] [cursor=pointer]:
+              - /url: /media
+          - listitem [ref=e29]:
+            - link "تواصل معنا" [ref=e410] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e31]:
+        - button "Switch language to EN" [active] [ref=e411] [cursor=pointer]: EN
+        - button "تفعيل الوضع الداكن" [ref=e412] [cursor=pointer]: داكن
+  - main [ref=e34]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - paragraph [ref=e38]: قمة بصمة لمدن المستقبل | مسقط 2026
+        - heading "قمة وجوائز نساء مدن المستقبل - بصمة" [level=1] [ref=e413]
+        - paragraph [ref=e40]: تعد بصمة منصة استراتيجية رائدة تجسّد حصاد عام كامل من الإنجازات الملموسة في مسيرة بناء مدن المستقبل، مع إبراز الدور المحوري للمرأة والشركاء الداعمين للاستدامة.
+        - generic [ref=e41]:
+          - link "شارك معنا" [ref=e414] [cursor=pointer]:
+            - /url: /contact
+          - link "تعرف على مبادراتنا" [ref=e415] [cursor=pointer]:
+            - /url: /events
+          - link "من نحن" [ref=e416] [cursor=pointer]:
+            - /url: /about
+        - generic [ref=e45]:
+          - generic [ref=e417]: 20-21 نوفمبر 2026
+          - generic [ref=e418]: مسقط، سلطنة عُمان
+          - generic [ref=e419]: "النطاق الرسمي: cccities.net"
+      - generic [ref=e49]:
+        - img "قمة وجوائز نساء مدن المستقبل - بصمة" [ref=e420]
+        - generic [ref=e50]:
+          - strong [ref=e51]: 20-21 نوفمبر 2026
+          - generic [ref=e52]: مسقط، سلطنة عُمان
+        - generic [ref=e53]:
+          - article [ref=e54]:
+            - heading "Future Tracks" [level=3] [ref=e55]
+            - paragraph [ref=e56]: مسارات القمة تجمع السياسات والابتكار والاستثمار والإعلام ضمن أثر حضري قابل للقياس.
+          - article [ref=e421]:
+            - heading "Women Leadership Awards" [level=3] [ref=e422]
+            - paragraph [ref=e423]: تكريم القيادات النسائية والشركاء الذين قادوا التحول الحضري المستدام.
+    - generic [ref=e61]:
+      - article [ref=e62]:
+        - paragraph [ref=e63]: عن القمة
+        - heading "منصة تصنع أثرًا حضريًا ممتدًا" [level=2] [ref=e424]
+        - paragraph [ref=e65]: تجمع بصمة تحت مظلة واحدة صناع القرار والقيادات النسائية والقطاع الخاص والمؤسسات التنموية لتسريع الحلول الحضرية العملية والإنسانية.
+        - paragraph [ref=e66]: التركيز لا يقتصر على الجلسات، بل يمتد إلى مسارات تنفيذ وشراكات استراتيجية ونماذج قابلة للتوسع عبر المدن والمحافظات.
+        - link "اكتشف فعاليات القمة" [ref=e425] [cursor=pointer]:
+          - /url: /events
+          - generic [ref=e68]: اكتشف فعاليات القمة
+          - generic [ref=e69]: →
+      - complementary [ref=e70]:
+        - heading "لماذا بصمة الآن؟" [level=3] [ref=e426]
+        - generic [ref=e72]:
+          - article [ref=e427]:
+            - generic [ref=e428]: مسار قيادي
+            - heading "قيادة نسائية مؤثرة" [level=4] [ref=e429]
+            - paragraph [ref=e430]: تمكين المرأة كصاحبة قرار استراتيجية في التخطيط والتنفيذ الحضري.
+          - article [ref=e431]:
+            - generic [ref=e432]: نموذج تكاملي
+            - heading "شراكات مستدامة" [level=4] [ref=e433]
+            - paragraph [ref=e434]: ربط الجهات الحكومية والخاصة والمجتمعية ضمن منظومة أثر قابلة للاستمرار.
+          - article [ref=e435]:
+            - generic [ref=e436]: تنفيذ فعلي
+            - heading "نتائج قابلة للقياس" [level=4] [ref=e437]
+            - paragraph [ref=e438]: تحويل الحوار إلى مبادرات ومشاريع واضحة النتائج على أرض الواقع.
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - paragraph [ref=e88]: مؤشرات الأثر
+        - heading "أثر ملموس عبر النسخة السابقة" [level=2] [ref=e439]
+        - paragraph [ref=e90]: خط أساس موثّق يدعم الانتقال إلى نسخة أكثر عمقًا وتأثيرًا.
+      - generic [ref=e93]:
+        - article [ref=e440]:
+          - strong [ref=e441]: "+1800"
+          - text: مشاركة من القطاعين العام والخاص
+        - article [ref=e442]:
+          - strong [ref=e443]: "42"
+          - text: جلسة وورشة تنفيذية
+        - article [ref=e444]:
+          - strong [ref=e445]: "16"
+          - text: جائزة ضمن مسارات متعددة
+        - article [ref=e446]:
+          - strong [ref=e447]: "11"
+          - text: فائزة من محافظات مختلفة
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - paragraph [ref=e105]: المبادرات
+        - heading "محاور البرامج والخدمات الاستراتيجية" [level=2] [ref=e448]
+        - paragraph [ref=e107]: مسارات واضحة تحوّل الاهتمام إلى مشاركة تنفيذية حقيقية.
+      - generic [ref=e109]:
+        - article [ref=e449]:
+          - img "الخدمات الاستراتيجية" [ref=e451]
+          - generic [ref=e453]:
+            - heading "الخدمات الاستراتيجية" [level=3] [ref=e454]
+            - paragraph [ref=e455]: مسارات تعاون احترافية للجهات التي تسهم في أثر مدن المستقبل.
+            - link "عرض الخدمات" [ref=e456] [cursor=pointer]:
+              - /url: /about
+              - generic [ref=e457]: عرض الخدمات
+              - generic [ref=e458]: →
+        - article [ref=e459]:
+          - img "فعاليات القمة" [ref=e461]
+          - generic [ref=e463]:
+            - heading "فعاليات القمة" [level=3] [ref=e464]
+            - paragraph [ref=e465]: جلسات وحوارات تنفيذية وورش عملية تُنتج نتائج قابلة للتطبيق.
+            - link "استعرض الفعاليات" [ref=e466] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e467]: استعرض الفعاليات
+              - generic [ref=e468]: →
+        - article [ref=e469]:
+          - img "المركز الإعلامي" [ref=e471]
+          - generic [ref=e473]:
+            - heading "المركز الإعلامي" [level=3] [ref=e474]
+            - paragraph [ref=e475]: تغطيات الاتفاقيات، الأخبار الرسمية، والتقارير ضمن منظومة المبادرة.
+            - link "زيارة المركز الإعلامي" [ref=e476] [cursor=pointer]:
+              - /url: /media
+              - generic [ref=e477]: زيارة المركز الإعلامي
+              - generic [ref=e478]: →
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - paragraph [ref=e143]: المتحدثون البارزون
+        - heading "قيادات ترسم خارطة المدن القادمة" [level=2] [ref=e479]
+        - paragraph [ref=e145]: نخبة تجمع بين الرؤية والسياسات والتنفيذ العملي.
+      - generic [ref=e147]:
+        - article [ref=e480]:
+          - img "د. مريم الحارثية" [ref=e482]
+          - generic [ref=e483]:
+            - heading "د. مريم الحارثية" [level=3] [ref=e484]
+            - paragraph [ref=e485]: قيادة التحول الحضري
+            - paragraph [ref=e486]: تقود برامج سياسات حضرية متوازنة تدمج التقنية مع العدالة المجتمعية.
+        - article [ref=e487]:
+          - img "أ. ليلى الحضرمية" [ref=e489]
+          - generic [ref=e490]:
+            - heading "أ. ليلى الحضرمية" [level=3] [ref=e491]
+            - paragraph [ref=e492]: المؤسس ورئيس مجلس الإدارة
+            - paragraph [ref=e493]: تقود الاتجاه الاستراتيجي طويل المدى لمنصة بصمة وتعزز نموها المؤسسي.
+        - article [ref=e494]:
+          - img "د. سهام الحارثية" [ref=e496]
+          - generic [ref=e497]:
+            - heading "د. سهام الحارثية" [level=3] [ref=e498]
+            - paragraph [ref=e499]: عضو المجلس الاستشاري
+            - paragraph [ref=e500]: تربط بين المعرفة البحثية والتنفيذ الفعلي في مسارات المدن المستقبلية.
+        - article [ref=e501]:
+          - img "د. عامر الرواسي" [ref=e503]
+          - generic [ref=e504]:
+            - heading "د. عامر الرواسي" [level=3] [ref=e505]
+            - paragraph [ref=e506]: عضو المجلس الاستشاري
+            - paragraph [ref=e507]: يسهم في تصميم أطر تعاون تضمن الاستمرارية والأثر القابل للقياس.
+    - generic [ref=e177]:
+      - generic [ref=e178]:
+        - paragraph [ref=e179]: جميع البصمات
+        - heading "نسخ بصمة" [level=2] [ref=e508]
+        - paragraph [ref=e181]: انتقل بسرعة بين النسخة المنجزة والنسخة القادمة بمسارات واضحة.
+      - generic [ref=e183]:
+        - article [ref=e509]:
+          - generic [ref=e510]:
+            - img "بصمة 1" [ref=e511]
+            - generic [ref=e513]: نسخة مكتملة • 2025
+          - generic [ref=e514]:
+            - heading "بصمة 1" [level=3] [ref=e515]
+            - paragraph [ref=e516]: لحظة انطلاق قوية رسخت الثقة الإقليمية والزخم التنفيذي.
+            - link "عرض التفاصيل" [ref=e517] [cursor=pointer]:
+              - /url: /basmah-1
+              - generic [ref=e518]: عرض التفاصيل
+              - generic [ref=e519]: →
+        - article [ref=e520]:
+          - generic [ref=e521]:
+            - img "بصمة 2" [ref=e522]
+            - generic [ref=e524]: قادمة في أكتوبر • أكتوبر 2026
+          - generic [ref=e525]:
+            - heading "بصمة 2" [level=3] [ref=e526]
+            - paragraph [ref=e527]: نسخة أوسع تركّز على الشراكات النوعية وفرص الأثر على نطاق أكبر.
+            - link "عرض التفاصيل" [ref=e528] [cursor=pointer]:
+              - /url: /basmah-2
+              - generic [ref=e529]: عرض التفاصيل
+              - generic [ref=e530]: →
+    - generic [ref=e207]:
+      - article [ref=e208]:
+        - paragraph [ref=e209]: ملخص بصمة 1
+        - 'heading "بصمة 1: لحظة انطلاق صنعت ثقة عالمية" [level=2] [ref=e531]'
+        - paragraph [ref=e211]: قصص التكريم، الورش التنفيذية، علاقات الشركاء، والتغطية الإعلامية الواسعة جعلت النسخة الأولى مرجعية تمهد لفصل أكثر تأثيرًا.
+        - link "استكشف النسخة السابقة" [ref=e532] [cursor=pointer]:
+          - /url: /basmah-1
+      - article [ref=e213]:
+        - heading "أبرز النقاط" [level=3] [ref=e533]
+        - list [ref=e215]:
+          - listitem [ref=e534]: "أربعة أنماط جلسات: حوار قيادي، حوار سياسات، ورش تطبيقية، ومنصة عروض."
+          - listitem [ref=e535]: تغطية إعلامية إقليمية ودولية واسعة.
+          - listitem [ref=e536]: شبكة علاقات استراتيجية بين القطاعين الحكومي والخاص.
+    - generic [ref=e220]:
+      - generic [ref=e221]:
+        - paragraph [ref=e222]: الرعاة والشركاء
+        - heading "شركاء يوسّعون الأثر" [level=2] [ref=e537]
+        - paragraph [ref=e224]: منظومة شراكة احترافية بفئات واضحة وتفعيل نوعي لكل شريك.
+      - generic [ref=e226]:
+        - article [ref=e538]:
+          - paragraph [ref=e539]: الشراكة الاستراتيجية
+          - paragraph [ref=e540]: جهات رئيسية تقود الأثر الحضري طويل المدى
+          - generic [ref=e542]:
+            - heading "UrbanTech Group" [level=3] [ref=e543]
+            - paragraph [ref=e544]: شريك منظومة التحول الحضري
+        - article [ref=e545]:
+          - paragraph [ref=e546]: فئات الرعاية
+          - paragraph [ref=e547]: داعمون أساسيون لمسارات القمة والتنفيذ
+          - generic [ref=e548]:
+            - generic [ref=e549]:
+              - heading "Oman Future Fund" [level=3] [ref=e550]
+              - paragraph [ref=e551]: الراعي البلاتيني لدعم النمو والابتكار
+            - generic [ref=e552]:
+              - heading "CityAI Labs" [level=3] [ref=e553]
+              - paragraph [ref=e554]: الراعي الذهبي لتقنيات المدن الذكية
+            - generic [ref=e555]:
+              - heading "Women in Mobility Network" [level=3] [ref=e556]
+              - paragraph [ref=e557]: الراعي الذهبي لتمكين التنقل الشامل
+        - article [ref=e558]:
+          - paragraph [ref=e559]: شركاء المنظومة
+          - paragraph [ref=e560]: شركاء الإعلام والمعرفة لتعزيز الانتشار والمصداقية
+          - generic [ref=e561]:
+            - generic [ref=e562]:
+              - heading "BuildNext" [level=3] [ref=e563]
+              - paragraph [ref=e564]: شريك الابتكار للبرامج التطبيقية
+            - generic [ref=e565]:
+              - heading "Future Cities TV" [level=3] [ref=e566]
+              - paragraph [ref=e567]: الشريك الإعلامي للتغطية التحريرية
+            - generic [ref=e568]:
+              - heading "Urban Policy Lab" [level=3] [ref=e569]
+              - paragraph [ref=e570]: الشريك المعرفي للإسناد السياساتي
+      - generic [ref=e260]:
+        - link "كن شريكًا مع بصمة" [ref=e571] [cursor=pointer]:
+          - /url: /partners
+        - link "احجز تذكرتك" [ref=e572] [cursor=pointer]:
+          - /url: /tickets
+    - generic [ref=e264]:
+      - generic [ref=e265]:
+        - paragraph [ref=e266]: الفعاليات
+        - heading "لقطة من الأنشطة" [level=2] [ref=e573]
+        - paragraph [ref=e268]: برنامج فعاليات مصمم للأثر التطبيقي وسهولة المشاركة.
+      - generic [ref=e270]:
+        - article [ref=e574]:
+          - img "جلسات قيادية" [ref=e576]
+          - generic [ref=e578]:
+            - heading "جلسات قيادية" [level=3] [ref=e579]
+            - paragraph [ref=e580]: حوارات مركزة حول الابتكار الحضري والتمكين والتأثير.
+        - article [ref=e581]:
+          - img "ورش تطبيقية" [ref=e583]
+          - generic [ref=e585]:
+            - heading "ورش تطبيقية" [level=3] [ref=e586]
+            - paragraph [ref=e587]: ورش عملية لنقل المعرفة وتحويلها إلى خطوات تنفيذية.
+        - article [ref=e588]:
+          - img "مساحات تشبيك" [ref=e590]
+          - generic [ref=e592]:
+            - heading "مساحات تشبيك" [level=3] [ref=e593]
+            - paragraph [ref=e594]: لقاءات منظمة تبني علاقات تعاون مستدامة بين المشاركين.
+      - link "استعرض الفعاليات" [ref=e595] [cursor=pointer]:
+        - /url: /events
+    - generic [ref=e295]:
+      - article [ref=e596]:
+        - paragraph [ref=e597]: المركز الإعلامي
+        - heading "أخبارنا وتغطيتنا الرسمية" [level=3] [ref=e598]
+        - paragraph [ref=e599]: تابع الاتفاقيات والزيارات والتقارير والتحديثات التحريرية من المنصة.
+        - generic [ref=e600]:
+          - generic [ref=e601]: إحاطات صحفية
+          - generic [ref=e602]: قصص قيادية
+          - generic [ref=e603]: اتفاقيات موقعة
+        - list [ref=e604]:
+          - listitem [ref=e605]: تحديثات الاتفاقيات والتوقيعات
+          - listitem [ref=e606]: قصص القيادات والمحتوى التحريري
+          - listitem [ref=e607]: تقارير رسمية ومواد إعلامية
+        - link "زيارة المركز الإعلامي" [ref=e608] [cursor=pointer]:
+          - /url: /media
+      - article [ref=e609]:
+        - paragraph [ref=e610]: التذاكر
+        - heading "التذاكر متاحة الآن" [level=3] [ref=e611]
+        - paragraph [ref=e612]: اختر باقتك وابدأ رحلة المشاركة في القمة والجوائز في مسقط.
+        - generic [ref=e613]:
+          - generic [ref=e614]: فردي
+          - generic [ref=e615]: VIP
+          - generic [ref=e616]: طلاب
+        - list [ref=e617]:
+          - listitem [ref=e618]: باقات فردية وVIP وطلاب
+          - listitem [ref=e619]: أولوية التسجيل المبكر
+          - listitem [ref=e620]: دعم إرشادي قبل المشاركة
+        - link "احجز تذكرتك" [ref=e621] [cursor=pointer]:
+          - /url: /tickets
+    - generic [ref=e323]:
+      - generic [ref=e324]:
+        - paragraph [ref=e325]: الإعلام
+        - heading "لقطة بصرية" [level=2] [ref=e622]
+        - paragraph [ref=e327]: محتوى بصري يوثق أجواء القمة ومسارات التعاون والتشبيك.
+      - generic [ref=e329]:
+        - img "لقطة بصرية" [ref=e623]
+        - img "لقطة بصرية" [ref=e624]
+        - img "لقطة بصرية" [ref=e625]
+        - img "لقطة بصرية" [ref=e626]
+      - generic [ref=e334]:
+        - link "عرض المعرض" [ref=e627] [cursor=pointer]:
+          - /url: /media
+        - link "تواصل مع الفريق" [ref=e628] [cursor=pointer]:
+          - /url: /contact
+    - article [ref=e339]:
+      - generic [ref=e340]:
+        - heading "جاهز لتكون جزءًا من بصمة؟" [level=2] [ref=e629]
+        - paragraph [ref=e342]: انضم إلى رحلة القمة، استكشف المبادرات، وتواصل مع فريق بصمة للشراكات وفرص المشاركة.
+      - generic [ref=e344]:
+        - link "شارك معنا" [ref=e630] [cursor=pointer]:
+          - /url: /contact
+        - link "تعرف على مبادراتنا" [ref=e631] [cursor=pointer]:
+          - /url: /events
+        - link "من نحن" [ref=e632] [cursor=pointer]:
+          - /url: /about
+  - contentinfo [ref=e348]:
+    - generic [ref=e349]:
+      - generic [ref=e350]:
+        - paragraph [ref=e351]: بصمة
+        - paragraph [ref=e352]: منصة فعاليات راقية تربط بين القيادة والابتكار والأثر المجتمعي ضمن تجربة واضحة وسهلة.
+        - generic [ref=e353]:
+          - heading "تابع بصمة" [level=3] [ref=e633]
+          - generic [ref=e355]:
+            - link "LinkedIn" [ref=e356] [cursor=pointer]:
+              - /url: https://www.linkedin.com
+              - img [ref=e357]
+              - generic [ref=e359]: /company/basmah
+            - link "Instagram" [ref=e360] [cursor=pointer]:
+              - /url: https://www.instagram.com
+              - img [ref=e361]
+              - generic [ref=e363]: "@basmah.om"
+            - link "X" [ref=e364] [cursor=pointer]:
+              - /url: https://x.com
+              - img [ref=e365]
+              - generic [ref=e367]: "@basmah_om"
+      - generic [ref=e368]:
+        - heading "روابط سريعة" [level=3] [ref=e634]
+        - list [ref=e370]:
+          - listitem [ref=e371]:
+            - link "الرئيسية" [ref=e635] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e373]:
+            - link "عن بصمة" [ref=e636] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e375]:
+            - link "الفعاليات" [ref=e637] [cursor=pointer]:
+              - /url: /events
+          - listitem [ref=e377]:
+            - link "التذاكر" [ref=e638] [cursor=pointer]:
+              - /url: /tickets
+          - listitem [ref=e379]:
+            - link "كن شريكًا" [ref=e639] [cursor=pointer]:
+              - /url: /partners
+          - listitem [ref=e381]:
+            - link "الإعلام" [ref=e640] [cursor=pointer]:
+              - /url: /media
+      - generic [ref=e383]:
+        - heading "تواصل" [level=3] [ref=e641]
+        - list [ref=e385]:
+          - listitem [ref=e642]:
+            - generic [ref=e643]: البريد الإلكتروني
+            - strong [ref=e644]: hello@basmah.om
+          - listitem [ref=e645]:
+            - generic [ref=e646]: الهاتف
+            - strong [ref=e647]: +968 9000 0000
+          - listitem [ref=e648]:
+            - generic [ref=e649]: الموقع
+            - strong [ref=e650]: مسقط، عُمان
+    - paragraph [ref=e396]: 2026 بصمة. جميع الحقوق محفوظة.

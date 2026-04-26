@@ -1,0 +1,10 @@
+export { default as Home } from './Home';
+export { default as AllBasmahs } from './AllBasmahs';
+export { default as Basmah1 } from './Basmah1';
+export { default as Basmah2 } from './Basmah2';
+export { default as Partners } from './Partners';
+export { default as Tickets } from './Tickets';
+export { default as Events } from './Events';
+export { default as Media } from './Media';
+export { default as Contact } from './Contact';
+export { default as NotFound } from './NotFound';

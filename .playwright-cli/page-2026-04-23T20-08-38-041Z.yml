@@ -1,0 +1,140 @@
+- generic [ref=e3]:
+  - banner:
+    - generic [ref=e4]:
+      - link "Basmah Women Future Cities Initiative" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: Basmah
+          - generic [ref=e9]: Women Future Cities Initiative
+      - navigation "Primary" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e14]:
+            - link "About Basmah" [ref=e15] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e16]:
+            - button "All Basmahs" [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]: All Basmahs
+            - menu:
+              - link "All Basmahs":
+                - /url: /all-basmahs
+              - link "Basmah 1":
+                - /url: /basmah-1
+              - link "Basmah 2":
+                - /url: /basmah-2
+          - listitem [ref=e21]:
+            - link "Events" [ref=e22] [cursor=pointer]:
+              - /url: /events
+          - listitem [ref=e23]:
+            - link "Tickets" [active] [ref=e24] [cursor=pointer]:
+              - /url: /tickets
+          - listitem [ref=e25]:
+            - link "Partner With Us" [ref=e26] [cursor=pointer]:
+              - /url: /partners
+          - listitem [ref=e27]:
+            - link "Media" [ref=e28] [cursor=pointer]:
+              - /url: /media
+          - listitem [ref=e29]:
+            - link "Contact" [ref=e30] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e31]:
+        - button "Switch language to AR" [ref=e32] [cursor=pointer]: AR
+        - button "Switch to dark mode" [ref=e33] [cursor=pointer]: Dark
+  - main [ref=e34]:
+    - generic [ref=e403]:
+      - heading "Tickets" [level=1] [ref=e404]
+      - paragraph [ref=e405]: Select your attendance package and secure a premium summit experience in Muscat.
+    - generic [ref=e407]:
+      - generic [ref=e408]:
+        - heading "Tickets" [level=2] [ref=e409]
+        - paragraph [ref=e410]: Select your attendance package and secure a premium summit experience in Muscat.
+      - generic [ref=e412]:
+        - article [ref=e413]:
+          - paragraph [ref=e414]: Individual
+          - heading "For independent professionals" [level=3] [ref=e415]
+          - list [ref=e416]:
+            - listitem [ref=e417]: Full-day summit access
+            - listitem [ref=e418]: Session and workshop entry
+            - listitem [ref=e419]: Digital participation kit
+          - link "Book Individual" [ref=e420] [cursor=pointer]:
+            - /url: /contact
+        - article [ref=e421]:
+          - paragraph [ref=e422]: VIP
+          - heading "For leaders and executive guests" [level=3] [ref=e423]
+          - list [ref=e424]:
+            - listitem [ref=e425]: Priority seating and reception
+            - listitem [ref=e426]: VIP networking lounge
+            - listitem [ref=e427]: Priority support and registration desk
+          - link "Book VIP" [ref=e428] [cursor=pointer]:
+            - /url: /contact
+        - article [ref=e429]:
+          - paragraph [ref=e430]: Student
+          - heading "For universities and youth delegates" [level=3] [ref=e431]
+          - list [ref=e432]:
+            - listitem [ref=e433]: Discounted pass
+            - listitem [ref=e434]: Learning tracks access
+            - listitem [ref=e435]: Career and mentorship touchpoints
+          - link "Book Student" [ref=e436] [cursor=pointer]:
+            - /url: /contact
+      - article [ref=e437]:
+        - heading "Need group registration or sponsorship bundle?" [level=3] [ref=e438]
+        - paragraph [ref=e439]: Our team can curate attendance and partnership packages for institutions.
+        - link "Contact Ticket Desk" [ref=e440] [cursor=pointer]:
+          - /url: /contact
+  - contentinfo [ref=e348]:
+    - generic [ref=e349]:
+      - generic [ref=e350]:
+        - paragraph [ref=e351]: Basmah
+        - paragraph [ref=e352]: A premium event platform connecting leadership, innovation, and social impact through clear experiences.
+        - generic [ref=e353]:
+          - heading "Follow Basmah" [level=3] [ref=e354]
+          - generic [ref=e355]:
+            - link "LinkedIn" [ref=e356] [cursor=pointer]:
+              - /url: https://www.linkedin.com
+              - img [ref=e357]
+              - generic [ref=e359]: /company/basmah
+            - link "Instagram" [ref=e360] [cursor=pointer]:
+              - /url: https://www.instagram.com
+              - img [ref=e361]
+              - generic [ref=e363]: "@basmah.om"
+            - link "X" [ref=e364] [cursor=pointer]:
+              - /url: https://x.com
+              - img [ref=e365]
+              - generic [ref=e367]: "@basmah_om"
+      - generic [ref=e368]:
+        - heading "Quick Links" [level=3] [ref=e369]
+        - list [ref=e370]:
+          - listitem [ref=e371]:
+            - link "Home" [ref=e372] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e373]:
+            - link "About Basmah" [ref=e374] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e375]:
+            - link "Events" [ref=e376] [cursor=pointer]:
+              - /url: /events
+          - listitem [ref=e377]:
+            - link "Tickets" [ref=e378] [cursor=pointer]:
+              - /url: /tickets
+          - listitem [ref=e379]:
+            - link "Partner With Us" [ref=e380] [cursor=pointer]:
+              - /url: /partners
+          - listitem [ref=e381]:
+            - link "Media" [ref=e382] [cursor=pointer]:
+              - /url: /media
+      - generic [ref=e383]:
+        - heading "Contact" [level=3] [ref=e384]
+        - list [ref=e385]:
+          - listitem [ref=e386]:
+            - generic [ref=e387]: Email
+            - strong [ref=e388]: hello@basmah.om
+          - listitem [ref=e389]:
+            - generic [ref=e390]: Phone
+            - strong [ref=e391]: +968 9000 0000
+          - listitem [ref=e392]:
+            - generic [ref=e393]: Location
+            - strong [ref=e394]: Muscat, Oman
+    - paragraph [ref=e396]: 2026 Basmah. All rights reserved.

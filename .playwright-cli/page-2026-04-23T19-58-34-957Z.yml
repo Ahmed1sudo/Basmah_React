@@ -1,0 +1,396 @@
+- generic [ref=e3]:
+  - banner:
+    - generic [ref=e4]:
+      - link "Basmah Women Future Cities Initiative" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: Basmah
+          - generic [ref=e9]: Women Future Cities Initiative
+      - navigation "Primary" [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e14]:
+            - link "About Basmah" [ref=e15] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e16]:
+            - button "All Basmahs" [expanded] [active] [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]: All Basmahs
+            - menu [ref=e397]:
+              - link "All Basmahs" [ref=e398] [cursor=pointer]:
+                - /url: /all-basmahs
+              - link "Basmah 1" [ref=e399] [cursor=pointer]:
+                - /url: /basmah-1
+              - link "Basmah 2" [ref=e400] [cursor=pointer]:
+                - /url: /basmah-2
+          - listitem [ref=e21]:
+            - link "Events" [ref=e22] [cursor=pointer]:
+              - /url: /events
+          - listitem [ref=e23]:
+            - link "Tickets" [ref=e24] [cursor=pointer]:
+              - /url: /tickets
+          - listitem [ref=e25]:
+            - link "Partner With Us" [ref=e26] [cursor=pointer]:
+              - /url: /partners
+          - listitem [ref=e27]:
+            - link "Media" [ref=e28] [cursor=pointer]:
+              - /url: /media
+          - listitem [ref=e29]:
+            - link "Contact" [ref=e30] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e31]:
+        - button "Switch language to AR" [ref=e32] [cursor=pointer]: AR
+        - button "Switch to dark mode" [ref=e33] [cursor=pointer]: Dark
+  - main [ref=e34]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - paragraph [ref=e38]: Basmah Future Cities Summit | Muscat 2026
+        - heading "Basmah - Women Future Cities Summit & Awards" [level=1] [ref=e39]
+        - paragraph [ref=e40]: Basmah is a leading strategic platform reflecting a full year of measurable achievements in future-city development, celebrating women’s leadership and trusted partner impact.
+        - generic [ref=e41]:
+          - link "Join Us" [ref=e42] [cursor=pointer]:
+            - /url: /contact
+          - link "Explore Our Initiatives" [ref=e43] [cursor=pointer]:
+            - /url: /events
+          - link "About Us" [ref=e44] [cursor=pointer]:
+            - /url: /about
+        - generic [ref=e45]:
+          - generic [ref=e46]: 20-21 November 2026
+          - generic [ref=e47]: Muscat, Oman
+          - generic [ref=e48]: "Official domain: cccities.net"
+      - generic [ref=e49]:
+        - img "Basmah - Women Future Cities Summit & Awards" [ref=e401]
+        - generic [ref=e50]:
+          - strong [ref=e51]: 20-21 November 2026
+          - generic [ref=e52]: Muscat, Oman
+        - generic [ref=e53]:
+          - article [ref=e54]:
+            - heading "Future Tracks" [level=3] [ref=e55]
+            - paragraph [ref=e56]: Policy, innovation, investment, and media pathways aligned for measurable urban impact.
+          - article [ref=e57]:
+            - heading "Leadership Awards" [level=3] [ref=e58]
+            - paragraph [ref=e59]: Recognizing women leaders and partners who advanced sustainable city transformation.
+    - generic [ref=e61]:
+      - article [ref=e62]:
+        - paragraph [ref=e63]: About The Summit
+        - heading "A Platform Built for Long-Term Urban Impact" [level=2] [ref=e64]
+        - paragraph [ref=e65]: Basmah unites decision-makers, women leaders, private sector stakeholders, and development actors into one ecosystem to accelerate practical, human-centered future-city solutions.
+        - paragraph [ref=e66]: The summit goes beyond dialogue into implementation pathways, strategic collaboration, and scalable models across cities and governorates.
+        - link "Discover Summit Events" [ref=e67] [cursor=pointer]:
+          - /url: /events
+          - generic [ref=e68]: Discover Summit Events
+          - generic [ref=e69]: →
+      - complementary [ref=e70]:
+        - heading "Why Basmah Now?" [level=3] [ref=e71]
+        - generic [ref=e72]:
+          - article [ref=e73]:
+            - generic [ref=e74]: Leadership Track
+            - heading "Women-Centered Leadership" [level=4] [ref=e75]
+            - paragraph [ref=e76]: Women are positioned as strategic decision-makers in planning and implementation.
+          - article [ref=e77]:
+            - generic [ref=e78]: Cross-Sector Model
+            - heading "Sustainable Partnerships" [level=4] [ref=e79]
+            - paragraph [ref=e80]: Government, private, and civil actors collaborate inside one measurable framework.
+          - article [ref=e81]:
+            - generic [ref=e82]: Applied Delivery
+            - heading "Measurable Outcomes" [level=4] [ref=e83]
+            - paragraph [ref=e84]: Dialogue is converted into initiatives with clear ownership and visible progress.
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - paragraph [ref=e88]: Impact Metrics
+        - heading "Measured Impact from the Previous Edition" [level=2] [ref=e89]
+        - paragraph [ref=e90]: A proven performance baseline that supports the growth of Basmah 2.
+      - generic [ref=e93]:
+        - article [ref=e94]:
+          - strong [ref=e95]: 1800+
+          - text: Participants from public and private sectors
+        - article [ref=e96]:
+          - strong [ref=e97]: "42"
+          - text: Sessions and execution workshops
+        - article [ref=e98]:
+          - strong [ref=e99]: "16"
+          - text: Award categories
+        - article [ref=e100]:
+          - strong [ref=e101]: "11"
+          - text: Winners from different governorates
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - paragraph [ref=e105]: Initiatives
+        - heading "Programs and Strategic Offerings" [level=2] [ref=e106]
+        - paragraph [ref=e107]: Clear participation tracks that convert interest into practical collaboration.
+      - generic [ref=e109]:
+        - article [ref=e110]:
+          - img "Strategic Services" [ref=e112]
+          - generic [ref=e114]:
+            - heading "Strategic Services" [level=3] [ref=e115]
+            - paragraph [ref=e116]: Professional collaboration tracks for institutions contributing to future-city impact.
+            - link "View Services" [ref=e117] [cursor=pointer]:
+              - /url: /about
+              - generic [ref=e118]: View Services
+              - generic [ref=e119]: →
+        - article [ref=e120]:
+          - img "Summit Events" [ref=e122]
+          - generic [ref=e124]:
+            - heading "Summit Events" [level=3] [ref=e125]
+            - paragraph [ref=e126]: Panels, executive discussions, and practical workshops for actionable outcomes.
+            - link "Explore Events" [ref=e127] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e128]: Explore Events
+              - generic [ref=e129]: →
+        - article [ref=e130]:
+          - img "Media Center" [ref=e132]
+          - generic [ref=e134]:
+            - heading "Media Center" [level=3] [ref=e135]
+            - paragraph [ref=e136]: News, agreements coverage, reports, and leadership stories from the initiative ecosystem.
+            - link "Visit Media Center" [ref=e137] [cursor=pointer]:
+              - /url: /media
+              - generic [ref=e138]: Visit Media Center
+              - generic [ref=e139]: →
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - paragraph [ref=e143]: Featured Speakers
+        - heading "Leadership Shaping the Next City Map" [level=2] [ref=e144]
+        - paragraph [ref=e145]: A curated lineup connecting strategy, policy, and execution.
+      - generic [ref=e147]:
+        - article [ref=e148]:
+          - img "Dr. Maryam Al Harthy" [ref=e150]
+          - generic [ref=e151]:
+            - heading "Dr. Maryam Al Harthy" [level=3] [ref=e152]
+            - paragraph [ref=e153]: Urban Transformation Leadership
+            - paragraph [ref=e154]: Leads balanced urban policy programs that merge technology with social equity.
+        - article [ref=e155]:
+          - img "Laila Al Hadhrami" [ref=e157]
+          - generic [ref=e158]:
+            - heading "Laila Al Hadhrami" [level=3] [ref=e159]
+            - paragraph [ref=e160]: Founder & Chairperson
+            - paragraph [ref=e161]: Guides Basmah’s long-term strategic direction and institutional growth.
+        - article [ref=e162]:
+          - img "Dr. Seham Al Harthy" [ref=e164]
+          - generic [ref=e165]:
+            - heading "Dr. Seham Al Harthy" [level=3] [ref=e166]
+            - paragraph [ref=e167]: Advisory Board Member
+            - paragraph [ref=e168]: Bridges research insight with implementation across future-city tracks.
+        - article [ref=e169]:
+          - img "Dr. Amer Al Rawahi" [ref=e171]
+          - generic [ref=e172]:
+            - heading "Dr. Amer Al Rawahi" [level=3] [ref=e173]
+            - paragraph [ref=e174]: Advisory Board Member
+            - paragraph [ref=e175]: Supports collaboration frameworks that ensure continuity and measurable impact.
+    - generic [ref=e177]:
+      - generic [ref=e178]:
+        - paragraph [ref=e179]: All Basmahs
+        - heading "Basmah Editions" [level=2] [ref=e180]
+        - paragraph [ref=e181]: Quickly navigate between completed and upcoming editions with clear pathways.
+      - generic [ref=e183]:
+        - article [ref=e184]:
+          - generic [ref=e185]:
+            - img "Basmah 1" [ref=e186]
+            - generic [ref=e188]: Completed Edition • 2025
+          - generic [ref=e189]:
+            - heading "Basmah 1" [level=3] [ref=e190]
+            - paragraph [ref=e191]: A launch moment that built regional trust and execution momentum.
+            - link "See Details" [ref=e192] [cursor=pointer]:
+              - /url: /basmah-1
+              - generic [ref=e193]: See Details
+              - generic [ref=e194]: →
+        - article [ref=e195]:
+          - generic [ref=e196]:
+            - img "Basmah 2" [ref=e197]
+            - generic [ref=e199]: Upcoming in October • October 2026
+          - generic [ref=e200]:
+            - heading "Basmah 2" [level=3] [ref=e201]
+            - paragraph [ref=e202]: A broader edition focused on scale, partnerships, and applied opportunities.
+            - link "See Details" [ref=e203] [cursor=pointer]:
+              - /url: /basmah-2
+              - generic [ref=e204]: See Details
+              - generic [ref=e205]: →
+    - generic [ref=e207]:
+      - article [ref=e208]:
+        - paragraph [ref=e209]: Basmah 1 Recap
+        - heading "A Launch Moment that Built Global Trust" [level=2] [ref=e210]
+        - paragraph [ref=e211]: Award stories, execution workshops, strategic partner relations, and broad media coverage positioned Basmah 1 as a strong benchmark for the next chapter.
+        - link "Explore Previous Edition" [ref=e212] [cursor=pointer]:
+          - /url: /basmah-1
+      - article [ref=e213]:
+        - heading "Highlights" [level=3] [ref=e214]
+        - list [ref=e215]:
+          - listitem [ref=e216]: "Four session formats: leadership dialogue, policy dialogue, practical workshops, and showcase platform."
+          - listitem [ref=e217]: Wide regional and international media coverage.
+          - listitem [ref=e218]: Strategic relationship network across public and private sectors.
+    - generic [ref=e220]:
+      - generic [ref=e221]:
+        - paragraph [ref=e222]: Sponsors & Partners
+        - heading "Partners Expanding the Impact" [level=2] [ref=e223]
+        - paragraph [ref=e224]: A curated partnership structure with clear categories and activation outcomes.
+      - generic [ref=e226]:
+        - article [ref=e227]:
+          - paragraph [ref=e228]: Strategic Partnership
+          - paragraph [ref=e229]: Anchor institutions shaping long-term transformation
+          - generic [ref=e231]:
+            - heading "UrbanTech Group" [level=3] [ref=e232]
+            - paragraph [ref=e233]: Urban transformation ecosystem partner
+        - article [ref=e234]:
+          - paragraph [ref=e235]: Sponsor Tiers
+          - paragraph [ref=e236]: Main contributors powering growth and delivery
+          - generic [ref=e237]:
+            - generic [ref=e238]:
+              - heading "Oman Future Fund" [level=3] [ref=e239]
+              - paragraph [ref=e240]: Platinum sponsor for growth and innovation
+            - generic [ref=e241]:
+              - heading "CityAI Labs" [level=3] [ref=e242]
+              - paragraph [ref=e243]: Gold sponsor for smart-city technologies
+            - generic [ref=e244]:
+              - heading "Women in Mobility Network" [level=3] [ref=e245]
+              - paragraph [ref=e246]: Gold sponsor for inclusive mobility
+        - article [ref=e247]:
+          - paragraph [ref=e248]: Ecosystem Partners
+          - paragraph [ref=e249]: Media and knowledge partners amplifying visibility
+          - generic [ref=e250]:
+            - generic [ref=e251]:
+              - heading "BuildNext" [level=3] [ref=e252]
+              - paragraph [ref=e253]: Innovation partner for implementation programs
+            - generic [ref=e254]:
+              - heading "Future Cities TV" [level=3] [ref=e255]
+              - paragraph [ref=e256]: Media partner for editorial coverage
+            - generic [ref=e257]:
+              - heading "Urban Policy Lab" [level=3] [ref=e258]
+              - paragraph [ref=e259]: Knowledge partner for policy insight
+      - generic [ref=e260]:
+        - link "Become a Partner" [ref=e261] [cursor=pointer]:
+          - /url: /partners
+        - link "Book Tickets" [ref=e262] [cursor=pointer]:
+          - /url: /tickets
+    - generic [ref=e264]:
+      - generic [ref=e265]:
+        - paragraph [ref=e266]: Events
+        - heading "Activities Snapshot" [level=2] [ref=e267]
+        - paragraph [ref=e268]: Program highlights designed for practical impact and participation clarity.
+      - generic [ref=e270]:
+        - article [ref=e271]:
+          - img "Leadership Panels" [ref=e273]
+          - generic [ref=e275]:
+            - heading "Leadership Panels" [level=3] [ref=e276]
+            - paragraph [ref=e277]: Moderated conversations around innovation, urban growth, and social inclusion.
+        - article [ref=e278]:
+          - img "Hands-on Workshops" [ref=e280]
+          - generic [ref=e282]:
+            - heading "Hands-on Workshops" [level=3] [ref=e283]
+            - paragraph [ref=e284]: Practical sessions designed for implementation and direct knowledge transfer.
+        - article [ref=e285]:
+          - img "Networking Moments" [ref=e287]
+          - generic [ref=e289]:
+            - heading "Networking Moments" [level=3] [ref=e290]
+            - paragraph [ref=e291]: Structured networking spaces that encourage long-term collaboration.
+      - link "Discover Events" [ref=e293] [cursor=pointer]:
+        - /url: /events
+    - generic [ref=e295]:
+      - article [ref=e296]:
+        - paragraph [ref=e297]: Media Center
+        - heading "Our News and Official Coverage" [level=3] [ref=e298]
+        - paragraph [ref=e299]: Track agreements, official visits, reports, and editorial updates from the platform.
+        - generic [ref=e300]:
+          - generic [ref=e301]: Press briefings
+          - generic [ref=e302]: Leadership stories
+          - generic [ref=e303]: Signed agreements
+        - list [ref=e304]:
+          - listitem [ref=e305]: Agreements and signing updates
+          - listitem [ref=e306]: Leadership stories and editorials
+          - listitem [ref=e307]: Official reports and media assets
+        - link "Visit Media Center" [ref=e308] [cursor=pointer]:
+          - /url: /media
+      - article [ref=e309]:
+        - paragraph [ref=e310]: Tickets
+        - heading "Tickets Are Now Available" [level=3] [ref=e311]
+        - paragraph [ref=e312]: Choose the right pass and join the summit and awards journey in Muscat.
+        - generic [ref=e313]:
+          - generic [ref=e314]: Individual
+          - generic [ref=e315]: VIP
+          - generic [ref=e316]: Student
+        - list [ref=e317]:
+          - listitem [ref=e318]: Individual, VIP, and student access
+          - listitem [ref=e319]: Early registration priority
+          - listitem [ref=e320]: Guided participation support
+        - link "Book Tickets" [ref=e321] [cursor=pointer]:
+          - /url: /tickets
+    - generic [ref=e323]:
+      - generic [ref=e324]:
+        - paragraph [ref=e325]: Media
+        - heading "Visual Snapshot" [level=2] [ref=e326]
+        - paragraph [ref=e327]: Supporting visuals reflecting summit atmosphere, collaboration tracks, and networking moments.
+      - generic [ref=e329]:
+        - img "Visual Snapshot" [ref=e330]
+        - img "Visual Snapshot" [ref=e331]
+        - img "Visual Snapshot" [ref=e332]
+        - img "Visual Snapshot" [ref=e333]
+      - generic [ref=e334]:
+        - link "View Gallery" [ref=e335] [cursor=pointer]:
+          - /url: /media
+        - link "Contact Team" [ref=e336] [cursor=pointer]:
+          - /url: /contact
+    - article [ref=e339]:
+      - generic [ref=e340]:
+        - heading "Ready to Be Part of Basmah?" [level=2] [ref=e341]
+        - paragraph [ref=e342]: Join the summit journey, explore initiatives, and connect with the Basmah team for partnerships and participation.
+      - generic [ref=e344]:
+        - link "Join Us" [ref=e345] [cursor=pointer]:
+          - /url: /contact
+        - link "Explore Our Initiatives" [ref=e346] [cursor=pointer]:
+          - /url: /events
+        - link "About Us" [ref=e347] [cursor=pointer]:
+          - /url: /about
+  - contentinfo [ref=e348]:
+    - generic [ref=e349]:
+      - generic [ref=e350]:
+        - paragraph [ref=e351]: Basmah
+        - paragraph [ref=e352]: A premium event platform connecting leadership, innovation, and social impact through clear experiences.
+        - generic [ref=e353]:
+          - heading "Follow Basmah" [level=3] [ref=e354]
+          - generic [ref=e355]:
+            - link "LinkedIn" [ref=e356] [cursor=pointer]:
+              - /url: https://www.linkedin.com
+              - img [ref=e357]
+              - generic [ref=e359]: /company/basmah
+            - link "Instagram" [ref=e360] [cursor=pointer]:
+              - /url: https://www.instagram.com
+              - img [ref=e361]
+              - generic [ref=e363]: "@basmah.om"
+            - link "X" [ref=e364] [cursor=pointer]:
+              - /url: https://x.com
+              - img [ref=e365]
+              - generic [ref=e367]: "@basmah_om"
+      - generic [ref=e368]:
+        - heading "Quick Links" [level=3] [ref=e369]
+        - list [ref=e370]:
+          - listitem [ref=e371]:
+            - link "Home" [ref=e372] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e373]:
+            - link "About Basmah" [ref=e374] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e375]:
+            - link "Events" [ref=e376] [cursor=pointer]:
+              - /url: /events
+          - listitem [ref=e377]:
+            - link "Tickets" [ref=e378] [cursor=pointer]:
+              - /url: /tickets
+          - listitem [ref=e379]:
+            - link "Partner With Us" [ref=e380] [cursor=pointer]:
+              - /url: /partners
+          - listitem [ref=e381]:
+            - link "Media" [ref=e382] [cursor=pointer]:
+              - /url: /media
+      - generic [ref=e383]:
+        - heading "Contact" [level=3] [ref=e384]
+        - list [ref=e385]:
+          - listitem [ref=e386]:
+            - generic [ref=e387]: Email
+            - strong [ref=e388]: hello@basmah.om
+          - listitem [ref=e389]:
+            - generic [ref=e390]: Phone
+            - strong [ref=e391]: +968 9000 0000
+          - listitem [ref=e392]:
+            - generic [ref=e393]: Location
+            - strong [ref=e394]: Muscat, Oman
+    - paragraph [ref=e396]: 2026 Basmah. All rights reserved.
